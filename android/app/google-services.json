@@ -1,0 +1,30 @@
+{
+    "project_info": {
+        "project_number": "989156590412",
+        "project_id": "muslim-guide-2a184",
+        "storage_bucket": "muslim-guide-2a184.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:989156590412:android:8f6843a1d77e88a22f85e9",
+                "android_client_info": {
+                    "package_name": "com.islamiguide.muslim_guide"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyARW8u2jXXrq8q3U9yb7QzzDeErrP7Z8Ac"
+                }
+            ],
+            "services": {
+                "logo_image": "other_resources/android_client_img.png",
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
