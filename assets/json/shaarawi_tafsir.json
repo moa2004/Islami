@@ -1,0 +1,1058 @@
+{
+    "title": "تفسير الشيخ الشعراوي",
+    "description": "خواطر الإمام محمد متولي الشعراوي في تفسير القرآن الكريم",
+    "narrator": "الإمام محمد متولي الشعراوي",
+    "image": "assets/images/shaarawi.png",
+    "surahs": [
+        {
+            "id": 1,
+            "name": "المقدمة - الجزء 1",
+            "nameEn": "Introduction Part 1",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/000%20-%20Intro_Part1.mp3"
+        },
+        {
+            "id": 2,
+            "name": "المقدمة - الجزء 2",
+            "nameEn": "Introduction Part 2",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/000%20-%20Intro_Part2.mp3"
+        },
+        {
+            "id": 3,
+            "name": "المقدمة - الجزء 3",
+            "nameEn": "Introduction Part 3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/000%20-%20Intro_Part3.mp3"
+        },
+        {
+            "id": 4,
+            "name": "الفاتحة - الجزء 1",
+            "nameEn": "Al-Fatiha Part 1",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/001-%20ElFate7a_Part1.mp3"
+        },
+        {
+            "id": 5,
+            "name": "الفاتحة - الجزء 2",
+            "nameEn": "Al-Fatiha Part 2",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/001-%20ElFate7a_Part2.mp3"
+        },
+        {
+            "id": 6,
+            "name": "الفاتحة - الجزء 3",
+            "nameEn": "Al-Fatiha Part 3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/001-%20ElFate7a_Part3.mp3"
+        },
+        {
+            "id": 7,
+            "name": "الفاتحة - الجزء 4",
+            "nameEn": "Al-Fatiha Part 4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/001-%20ElFate7a_Part4.mp3"
+        },
+        {
+            "id": 8,
+            "name": "الفاتحة - الجزء 5",
+            "nameEn": "Al-Fatiha Part 5",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/001-%20ElFate7a_Part5.mp3"
+        },
+        {
+            "id": 9,
+            "name": "الفاتحة - الجزء 6",
+            "nameEn": "Al-Fatiha Part 6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/001-%20ElFate7a_Part6.mp3"
+        },
+        {
+            "id": 10,
+            "name": "البقرة - آية 1-1",
+            "nameEn": "Al-Baqarah 1-1",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_001_001.mp3"
+        },
+        {
+            "id": 11,
+            "name": "البقرة - آية 1-3",
+            "nameEn": "Al-Baqarah 1-3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_001_003.mp3"
+        },
+        {
+            "id": 12,
+            "name": "البقرة - آية 3-4",
+            "nameEn": "Al-Baqarah 3-4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_003_004.mp3"
+        },
+        {
+            "id": 13,
+            "name": "البقرة - آية 4-5",
+            "nameEn": "Al-Baqarah 4-5",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_004_005.mp3"
+        },
+        {
+            "id": 14,
+            "name": "البقرة - آية 5-7",
+            "nameEn": "Al-Baqarah 5-7",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_005_007.mp3"
+        },
+        {
+            "id": 15,
+            "name": "البقرة - آية 8-9",
+            "nameEn": "Al-Baqarah 8-9",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_008_009.mp3"
+        },
+        {
+            "id": 16,
+            "name": "البقرة - آية 9-13",
+            "nameEn": "Al-Baqarah 9-13",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_009_013.mp3"
+        },
+        {
+            "id": 17,
+            "name": "البقرة - آية 13-17",
+            "nameEn": "Al-Baqarah 13-17",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_013_017.mp3"
+        },
+        {
+            "id": 18,
+            "name": "البقرة - آية 17-19",
+            "nameEn": "Al-Baqarah 17-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_017_019.mp3"
+        },
+        {
+            "id": 19,
+            "name": "البقرة - آية 17-21",
+            "nameEn": "Al-Baqarah 17-21",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_017_021.mp3"
+        },
+        {
+            "id": 20,
+            "name": "البقرة - آية 21-23",
+            "nameEn": "Al-Baqarah 21-23",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_021_023.mp3"
+        },
+        {
+            "id": 21,
+            "name": "البقرة - آية 23-23",
+            "nameEn": "Al-Baqarah 23",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_023_023.mp3"
+        },
+        {
+            "id": 22,
+            "name": "البقرة - آية 23-25",
+            "nameEn": "Al-Baqarah 23-25",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_023_025.mp3"
+        },
+        {
+            "id": 23,
+            "name": "البقرة - آية 25-26",
+            "nameEn": "Al-Baqarah 25-26",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_025_026.mp3"
+        },
+        {
+            "id": 24,
+            "name": "البقرة - آية 26-26",
+            "nameEn": "Al-Baqarah 26",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_026_026.mp3"
+        },
+        {
+            "id": 25,
+            "name": "البقرة - آية 26-27",
+            "nameEn": "Al-Baqarah 26-27",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_026_027.mp3"
+        },
+        {
+            "id": 26,
+            "name": "البقرة - آية 26-28",
+            "nameEn": "Al-Baqarah 26-28",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_026_028.mp3"
+        },
+        {
+            "id": 27,
+            "name": "البقرة - آية 28-28",
+            "nameEn": "Al-Baqarah 28",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_028_028.mp3"
+        },
+        {
+            "id": 28,
+            "name": "البقرة - آية 28-29",
+            "nameEn": "Al-Baqarah 28-29",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_028_029.mp3"
+        },
+        {
+            "id": 29,
+            "name": "البقرة - آية 29-29",
+            "nameEn": "Al-Baqarah 29",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_029_029.mp3"
+        },
+        {
+            "id": 30,
+            "name": "البقرة - آية 29-30",
+            "nameEn": "Al-Baqarah 29-30",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_029_030.mp3"
+        },
+        {
+            "id": 31,
+            "name": "البقرة - آية 30-30",
+            "nameEn": "Al-Baqarah 30",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_030_030.mp3"
+        },
+        {
+            "id": 32,
+            "name": "البقرة - آية 30-31",
+            "nameEn": "Al-Baqarah 30-31",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_030_031.mp3"
+        },
+        {
+            "id": 33,
+            "name": "البقرة - آية 30-34",
+            "nameEn": "Al-Baqarah 30-34",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_030_034.mp3"
+        },
+        {
+            "id": 34,
+            "name": "البقرة - آية 30-36",
+            "nameEn": "Al-Baqarah 30-36",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_030_036.mp3"
+        },
+        {
+            "id": 35,
+            "name": "البقرة - آية 34-35",
+            "nameEn": "Al-Baqarah 34-35",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_034_035.mp3"
+        },
+        {
+            "id": 36,
+            "name": "البقرة - آية 35-36",
+            "nameEn": "Al-Baqarah 35-36",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_035_036.mp3"
+        },
+        {
+            "id": 37,
+            "name": "البقرة - آية 36-36",
+            "nameEn": "Al-Baqarah 36",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_036_036.mp3"
+        },
+        {
+            "id": 38,
+            "name": "البقرة - آية 36-39",
+            "nameEn": "Al-Baqarah 36-39",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_036_039.mp3"
+        },
+        {
+            "id": 39,
+            "name": "البقرة - آية 38-40",
+            "nameEn": "Al-Baqarah 38-40",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/002_ElBakara_038_040.mp3"
+        },
+        {
+            "id": 40,
+            "name": "آل عمران - آية 1-3",
+            "nameEn": "Aal-Imran 1-3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_001_003.mp3"
+        },
+        {
+            "id": 41,
+            "name": "آل عمران - آية 3-7",
+            "nameEn": "Aal-Imran 3-7",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_003_007.mp3"
+        },
+        {
+            "id": 42,
+            "name": "آل عمران - آية 7-13",
+            "nameEn": "Aal-Imran 7-13",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_007_013.mp3"
+        },
+        {
+            "id": 43,
+            "name": "آل عمران - آية 13-14",
+            "nameEn": "Aal-Imran 13-14",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_013_014.mp3"
+        },
+        {
+            "id": 44,
+            "name": "آل عمران - آية 14-16",
+            "nameEn": "Aal-Imran 14-16",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_014_016.mp3"
+        },
+        {
+            "id": 45,
+            "name": "آل عمران - آية 16-18",
+            "nameEn": "Aal-Imran 16-18",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_016_018.mp3"
+        },
+        {
+            "id": 46,
+            "name": "آل عمران - آية 16-19",
+            "nameEn": "Aal-Imran 16-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_016_019.mp3"
+        },
+        {
+            "id": 47,
+            "name": "آل عمران - آية 18-19",
+            "nameEn": "Aal-Imran 18-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_018_019.mp3"
+        },
+        {
+            "id": 48,
+            "name": "آل عمران - آية 20-23",
+            "nameEn": "Aal-Imran 20-23",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_020_023.mp3"
+        },
+        {
+            "id": 49,
+            "name": "آل عمران - آية 23-26",
+            "nameEn": "Aal-Imran 23-26",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_023_026.mp3"
+        },
+        {
+            "id": 50,
+            "name": "آل عمران - آية 26-30",
+            "nameEn": "Aal-Imran 26-30",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_026_030.mp3"
+        },
+        {
+            "id": 51,
+            "name": "آل عمران - آية 30-35",
+            "nameEn": "Aal-Imran 30-35",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_030_035.mp3"
+        },
+        {
+            "id": 52,
+            "name": "آل عمران - آية 35-41",
+            "nameEn": "Aal-Imran 35-41",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_035_041.mp3"
+        },
+        {
+            "id": 53,
+            "name": "آل عمران - آية 37-46",
+            "nameEn": "Aal-Imran 37-46",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_037_046.mp3"
+        },
+        {
+            "id": 54,
+            "name": "آل عمران - آية 46-51",
+            "nameEn": "Aal-Imran 46-51",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_046_051.mp3"
+        },
+        {
+            "id": 55,
+            "name": "آل عمران - آية 51-54",
+            "nameEn": "Aal-Imran 51-54",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_051_054.mp3"
+        },
+        {
+            "id": 56,
+            "name": "آل عمران - آية 54-57",
+            "nameEn": "Aal-Imran 54-57",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_054_057.mp3"
+        },
+        {
+            "id": 57,
+            "name": "آل عمران - آية 58-67",
+            "nameEn": "Aal-Imran 58-67",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_058_067.mp3"
+        },
+        {
+            "id": 58,
+            "name": "آل عمران - آية 67-75",
+            "nameEn": "Aal-Imran 67-75",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_067_075.mp3"
+        },
+        {
+            "id": 59,
+            "name": "آل عمران - آية 75-78",
+            "nameEn": "Aal-Imran 75-78",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_075_078.mp3"
+        },
+        {
+            "id": 60,
+            "name": "آل عمران - آية 78-82",
+            "nameEn": "Aal-Imran 78-82",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/003_AL_OMRAN_078_082.mp3"
+        },
+        {
+            "id": 61,
+            "name": "النساء - آية 1-3",
+            "nameEn": "An-Nisa 1-3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_001_003.mp3"
+        },
+        {
+            "id": 62,
+            "name": "النساء - آية 3-7",
+            "nameEn": "An-Nisa 3-7",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_003_007.mp3"
+        },
+        {
+            "id": 63,
+            "name": "النساء - آية 7-12",
+            "nameEn": "An-Nisa 7-12",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_007_012.mp3"
+        },
+        {
+            "id": 64,
+            "name": "النساء - آية 12-14",
+            "nameEn": "An-Nisa 12-14",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_012_014.mp3"
+        },
+        {
+            "id": 65,
+            "name": "النساء - آية 14-15",
+            "nameEn": "An-Nisa 14-15",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_014_015.mp3"
+        },
+        {
+            "id": 66,
+            "name": "النساء - آية 15-17",
+            "nameEn": "An-Nisa 15-17",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_015_017.mp3"
+        },
+        {
+            "id": 67,
+            "name": "النساء - آية 17-20",
+            "nameEn": "An-Nisa 17-20",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_017_020.mp3"
+        },
+        {
+            "id": 68,
+            "name": "النساء - آية 20-23",
+            "nameEn": "An-Nisa 20-23",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_020_023.mp3"
+        },
+        {
+            "id": 69,
+            "name": "النساء - آية 23-24",
+            "nameEn": "An-Nisa 23-24",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_023_024.mp3"
+        },
+        {
+            "id": 70,
+            "name": "النساء - آية 25-28",
+            "nameEn": "An-Nisa 25-28",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/004_%D9%90AlNesaa_025_028.mp3"
+        },
+        {
+            "id": 71,
+            "name": "المائدة - آية 1",
+            "nameEn": "Al-Maidah 1",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_001_001.mp3"
+        },
+        {
+            "id": 72,
+            "name": "المائدة - آية 1-2",
+            "nameEn": "Al-Maidah 1-2",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_001_002.mp3"
+        },
+        {
+            "id": 73,
+            "name": "المائدة - آية 3-4",
+            "nameEn": "Al-Maidah 3-4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_003_004.mp3"
+        },
+        {
+            "id": 74,
+            "name": "المائدة - آية 4-5",
+            "nameEn": "Al-Maidah 4-5",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_004_005.mp3"
+        },
+        {
+            "id": 75,
+            "name": "المائدة - آية 5-6",
+            "nameEn": "Al-Maidah 5-6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_005_006.mp3"
+        },
+        {
+            "id": 76,
+            "name": "المائدة - آية 6-7",
+            "nameEn": "Al-Maidah 6-7",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_006_007.mp3"
+        },
+        {
+            "id": 77,
+            "name": "المائدة - آية 7-11",
+            "nameEn": "Al-Maidah 7-11",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_007_011.mp3"
+        },
+        {
+            "id": 78,
+            "name": "المائدة - آية 11-12",
+            "nameEn": "Al-Maidah 11-12",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_011_012.mp3"
+        },
+        {
+            "id": 79,
+            "name": "المائدة - آية 12-13",
+            "nameEn": "Al-Maidah 12-13",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_012_013.mp3"
+        },
+        {
+            "id": 80,
+            "name": "المائدة - آية 13-15",
+            "nameEn": "Al-Maidah 13-15",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/005_013_015.mp3"
+        },
+        {
+            "id": 81,
+            "name": "الأنعام - آية 1-6",
+            "nameEn": "Al-Anam 1-6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_001_006.mp3"
+        },
+        {
+            "id": 82,
+            "name": "الأنعام - آية 6-14",
+            "nameEn": "Al-Anam 6-14",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_006_014.mp3"
+        },
+        {
+            "id": 83,
+            "name": "الأنعام - آية 13-15",
+            "nameEn": "Al-Anam 13-15",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_013_015.mp3"
+        },
+        {
+            "id": 84,
+            "name": "الأنعام - آية 15-20",
+            "nameEn": "Al-Anam 15-20",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_015_020.mp3"
+        },
+        {
+            "id": 85,
+            "name": "الأنعام - آية 20-22",
+            "nameEn": "Al-Anam 20-22",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_020_022.mp3"
+        },
+        {
+            "id": 86,
+            "name": "الأنعام - آية 22-26",
+            "nameEn": "Al-Anam 22-26",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_022_026.mp3"
+        },
+        {
+            "id": 87,
+            "name": "الأنعام - آية 26-30",
+            "nameEn": "Al-Anam 26-30",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_026_030.mp3"
+        },
+        {
+            "id": 88,
+            "name": "الأنعام - آية 30-33",
+            "nameEn": "Al-Anam 30-33",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_030_033.mp3"
+        },
+        {
+            "id": 89,
+            "name": "الأنعام - آية 33-37",
+            "nameEn": "Al-Anam 33-37",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_033_037.mp3"
+        },
+        {
+            "id": 90,
+            "name": "الأنعام - آية 37-47",
+            "nameEn": "Al-Anam 37-47",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/006_037_047.mp3"
+        },
+        {
+            "id": 91,
+            "name": "الأعراف - آية 2-7",
+            "nameEn": "Al-Araf 2-7",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_002_007.mp3"
+        },
+        {
+            "id": 92,
+            "name": "الأعراف - آية 7-11",
+            "nameEn": "Al-Araf 7-11",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_007_011.mp3"
+        },
+        {
+            "id": 93,
+            "name": "الأعراف - آية 11-12",
+            "nameEn": "Al-Araf 11-12",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_011_012.mp3"
+        },
+        {
+            "id": 94,
+            "name": "الأعراف - آية 12-16",
+            "nameEn": "Al-Araf 12-16",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_012_016.mp3"
+        },
+        {
+            "id": 95,
+            "name": "الأعراف - آية 16-19",
+            "nameEn": "Al-Araf 16-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_016_019.mp3"
+        },
+        {
+            "id": 96,
+            "name": "الأعراف - آية 19-22",
+            "nameEn": "Al-Araf 19-22",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_019_022.mp3"
+        },
+        {
+            "id": 97,
+            "name": "الأعراف - آية 22-27",
+            "nameEn": "Al-Araf 22-27",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_022_027.mp3"
+        },
+        {
+            "id": 98,
+            "name": "الأعراف - آية 27-27",
+            "nameEn": "Al-Araf 27",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_027_027.mp3"
+        },
+        {
+            "id": 99,
+            "name": "الأعراف - آية 27-28",
+            "nameEn": "Al-Araf 27-28",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_027_028.mp3"
+        },
+        {
+            "id": 100,
+            "name": "الأعراف - آية 28-30",
+            "nameEn": "Al-Araf 28-30",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/007_028_030.mp3"
+        },
+        {
+            "id": 101,
+            "name": "الأنفال - آية 2-9",
+            "nameEn": "Al-Anfal 2-9",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_002_009.mp3"
+        },
+        {
+            "id": 102,
+            "name": "الأنفال - آية 9-15",
+            "nameEn": "Al-Anfal 9-15",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_009_015.mp3"
+        },
+        {
+            "id": 103,
+            "name": "الأنفال - آية 15-19",
+            "nameEn": "Al-Anfal 15-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_015_019.mp3"
+        },
+        {
+            "id": 104,
+            "name": "الأنفال - آية 19-24",
+            "nameEn": "Al-Anfal 19-24",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_019_024.mp3"
+        },
+        {
+            "id": 105,
+            "name": "الأنفال - آية 24-27",
+            "nameEn": "Al-Anfal 24-27",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_024_027.mp3"
+        },
+        {
+            "id": 106,
+            "name": "الأنفال - آية 27-30",
+            "nameEn": "Al-Anfal 27-30",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_027_030.mp3"
+        },
+        {
+            "id": 107,
+            "name": "الأنفال - آية 30-37",
+            "nameEn": "Al-Anfal 30-37",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_030_037.mp3"
+        },
+        {
+            "id": 108,
+            "name": "الأنفال - آية 37-44",
+            "nameEn": "Al-Anfal 37-44",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_037_044.mp3"
+        },
+        {
+            "id": 109,
+            "name": "الأنفال - آية 44-50",
+            "nameEn": "Al-Anfal 44-50",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_044_050.mp3"
+        },
+        {
+            "id": 110,
+            "name": "الأنفال - آية 49-54",
+            "nameEn": "Al-Anfal 49-54",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/008_049_054.mp3"
+        },
+        {
+            "id": 111,
+            "name": "التوبة - آية 1",
+            "nameEn": "At-Tawbah 1",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_001_001.mp3"
+        },
+        {
+            "id": 112,
+            "name": "التوبة - آية 2-4",
+            "nameEn": "At-Tawbah 2-4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_002_004.mp3"
+        },
+        {
+            "id": 113,
+            "name": "التوبة - آية 4-6",
+            "nameEn": "At-Tawbah 4-6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_004_006.mp3"
+        },
+        {
+            "id": 114,
+            "name": "التوبة - آية 6-6",
+            "nameEn": "At-Tawbah 6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_006_006.mp3"
+        },
+        {
+            "id": 115,
+            "name": "التوبة - آية 6-8",
+            "nameEn": "At-Tawbah 6-8",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_006_008.mp3"
+        },
+        {
+            "id": 116,
+            "name": "التوبة - آية 8-11",
+            "nameEn": "At-Tawbah 8-11",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_008_011.mp3"
+        },
+        {
+            "id": 117,
+            "name": "التوبة - آية 11-16",
+            "nameEn": "At-Tawbah 11-16",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_011_016.mp3"
+        },
+        {
+            "id": 118,
+            "name": "التوبة - آية 14-17",
+            "nameEn": "At-Tawbah 14-17",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_014_017.mp3"
+        },
+        {
+            "id": 119,
+            "name": "التوبة - آية 17-19",
+            "nameEn": "At-Tawbah 17-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_017_019.mp3"
+        },
+        {
+            "id": 120,
+            "name": "التوبة - آية 19-23",
+            "nameEn": "At-Tawbah 19-23",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/009_019_023.mp3"
+        },
+        {
+            "id": 121,
+            "name": "يونس - آية 1-2",
+            "nameEn": "Yunus 1-2",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_001_002.mp3"
+        },
+        {
+            "id": 122,
+            "name": "يونس - آية 2-3",
+            "nameEn": "Yunus 2-3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_002_003.mp3"
+        },
+        {
+            "id": 123,
+            "name": "يونس - آية 3-3",
+            "nameEn": "Yunus 3",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_003_003.mp3"
+        },
+        {
+            "id": 124,
+            "name": "يونس - آية 3-4",
+            "nameEn": "Yunus 3-4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_003_004.mp3"
+        },
+        {
+            "id": 125,
+            "name": "يونس - آية 4-6",
+            "nameEn": "Yunus 4-6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_004_006.mp3"
+        },
+        {
+            "id": 126,
+            "name": "يونس - آية 6-12",
+            "nameEn": "Yunus 6-12",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_006_012.mp3"
+        },
+        {
+            "id": 127,
+            "name": "يونس - آية 12-13",
+            "nameEn": "Yunus 12-13",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_012_013.mp3"
+        },
+        {
+            "id": 128,
+            "name": "يونس - آية 13-16",
+            "nameEn": "Yunus 13-16",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_013_016.mp3"
+        },
+        {
+            "id": 129,
+            "name": "يونس - آية 15-19",
+            "nameEn": "Yunus 15-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_015_019.mp3"
+        },
+        {
+            "id": 130,
+            "name": "يونس - آية 19-22",
+            "nameEn": "Yunus 19-22",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/010_019_022.mp3"
+        },
+        {
+            "id": 131,
+            "name": "هود - آية 1-4",
+            "nameEn": "Hud 1-4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_001_004.mp3"
+        },
+        {
+            "id": 132,
+            "name": "هود - آية 4-7",
+            "nameEn": "Hud 4-7",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_004_007.mp3"
+        },
+        {
+            "id": 133,
+            "name": "هود - آية 7-8",
+            "nameEn": "Hud 7-8",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_007_008.mp3"
+        },
+        {
+            "id": 134,
+            "name": "هود - آية 8-10",
+            "nameEn": "Hud 8-10",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_008_010.mp3"
+        },
+        {
+            "id": 135,
+            "name": "هود - آية 10-13",
+            "nameEn": "Hud 10-13",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_010_013.mp3"
+        },
+        {
+            "id": 136,
+            "name": "هود - آية 13-17",
+            "nameEn": "Hud 13-17",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_013_017.mp3"
+        },
+        {
+            "id": 137,
+            "name": "هود - آية 17-19",
+            "nameEn": "Hud 17-19",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_017_019.mp3"
+        },
+        {
+            "id": 138,
+            "name": "هود - آية 19-23",
+            "nameEn": "Hud 19-23",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_019_023.mp3"
+        },
+        {
+            "id": 139,
+            "name": "هود - آية 23-27",
+            "nameEn": "Hud 23-27",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_023_027.mp3"
+        },
+        {
+            "id": 140,
+            "name": "هود - آية 27-31",
+            "nameEn": "Hud 27-31",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/011_027_031.mp3"
+        },
+        {
+            "id": 141,
+            "name": "يوسف - آية 1-5",
+            "nameEn": "Yusuf 1-5",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_001_005.mp3"
+        },
+        {
+            "id": 142,
+            "name": "يوسف - آية 5-16",
+            "nameEn": "Yusuf 5-16",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_005_016.mp3"
+        },
+        {
+            "id": 143,
+            "name": "يوسف - آية 16-21",
+            "nameEn": "Yusuf 16-21",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_016_021.mp3"
+        },
+        {
+            "id": 144,
+            "name": "يوسف - آية 22-29",
+            "nameEn": "Yusuf 22-29",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_022_029.mp3"
+        },
+        {
+            "id": 145,
+            "name": "يوسف - آية 30-36",
+            "nameEn": "Yusuf 30-36",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_030_036.mp3"
+        },
+        {
+            "id": 146,
+            "name": "يوسف - آية 36-45",
+            "nameEn": "Yusuf 36-45",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_036_045.mp3"
+        },
+        {
+            "id": 147,
+            "name": "يوسف - آية 45-53",
+            "nameEn": "Yusuf 45-53",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_045_053.mp3"
+        },
+        {
+            "id": 148,
+            "name": "يوسف - آية 54-76",
+            "nameEn": "Yusuf 54-76",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_054_076.mp3"
+        },
+        {
+            "id": 149,
+            "name": "يوسف - آية 76-85",
+            "nameEn": "Yusuf 76-85",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_076_085.mp3"
+        },
+        {
+            "id": 150,
+            "name": "يوسف - آية 85-99",
+            "nameEn": "Yusuf 85-99",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/012_085_099.mp3"
+        },
+        {
+            "id": 151,
+            "name": "الرعد - آية 2",
+            "nameEn": "Ar-Rad 2",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_002_002.mp3"
+        },
+        {
+            "id": 152,
+            "name": "الرعد - آية 2-4",
+            "nameEn": "Ar-Rad 2-4",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_002_004.mp3"
+        },
+        {
+            "id": 153,
+            "name": "الرعد - آية 4-6",
+            "nameEn": "Ar-Rad 4-6",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_004_006.mp3"
+        },
+        {
+            "id": 154,
+            "name": "الرعد - آية 6-10",
+            "nameEn": "Ar-Rad 6-10",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_006_010.mp3"
+        },
+        {
+            "id": 155,
+            "name": "الرعد - آية 11-14",
+            "nameEn": "Ar-Rad 11-14",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_011_014.mp3"
+        },
+        {
+            "id": 156,
+            "name": "الرعد - آية 14-22",
+            "nameEn": "Ar-Rad 14-22",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_014_022.mp3"
+        },
+        {
+            "id": 157,
+            "name": "الرعد - آية 22-24",
+            "nameEn": "Ar-Rad 22-24",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_022_024.mp3"
+        },
+        {
+            "id": 158,
+            "name": "الرعد - آية 24-28",
+            "nameEn": "Ar-Rad 24-28",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_024_028.mp3"
+        },
+        {
+            "id": 159,
+            "name": "الرعد - آية 28-31",
+            "nameEn": "Ar-Rad 28-31",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_028_031.mp3"
+        },
+        {
+            "id": 160,
+            "name": "الرعد - آية 31-35",
+            "nameEn": "Ar-Rad 31-35",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/013_031_035.mp3"
+        },
+        {
+            "id": 161,
+            "name": "إبراهيم - آية 1-5",
+            "nameEn": "Ibrahim 1-5",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_001_005.mp3"
+        },
+        {
+            "id": 162,
+            "name": "إبراهيم - آية 6-18",
+            "nameEn": "Ibrahim 6-18",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_006_018.mp3"
+        },
+        {
+            "id": 163,
+            "name": "إبراهيم - آية 19-21",
+            "nameEn": "Ibrahim 19-21",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_019_021.mp3"
+        },
+        {
+            "id": 164,
+            "name": "إبراهيم - آية 22-25",
+            "nameEn": "Ibrahim 22-25",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_022_025.mp3"
+        },
+        {
+            "id": 165,
+            "name": "إبراهيم - آية 25-26",
+            "nameEn": "Ibrahim 25-26",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_025_026.mp3"
+        },
+        {
+            "id": 166,
+            "name": "إبراهيم - آية 27",
+            "nameEn": "Ibrahim 27",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_027_027.mp3"
+        },
+        {
+            "id": 167,
+            "name": "إبراهيم - آية 31",
+            "nameEn": "Ibrahim 31",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_031_031.mp3"
+        },
+        {
+            "id": 168,
+            "name": "إبراهيم - آية 32",
+            "nameEn": "Ibrahim 32",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_032_032.mp3"
+        },
+        {
+            "id": 169,
+            "name": "إبراهيم - آية 33-35",
+            "nameEn": "Ibrahim 33-35",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_033_035.mp3"
+        },
+        {
+            "id": 170,
+            "name": "إبراهيم - آية 35-37",
+            "nameEn": "Ibrahim 35-37",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_035_037.mp3"
+        },
+        {
+            "id": 171,
+            "name": "إبراهيم - آية 37-41",
+            "nameEn": "Ibrahim 37-41",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_037_041.mp3"
+        },
+        {
+            "id": 172,
+            "name": "إبراهيم - آية 42",
+            "nameEn": "Ibrahim 42",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_042_042.mp3"
+        },
+        {
+            "id": 173,
+            "name": "إبراهيم - آية 43-45",
+            "nameEn": "Ibrahim 43-45",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_043_045.mp3"
+        },
+        {
+            "id": 174,
+            "name": "إبراهيم - آية 46-49",
+            "nameEn": "Ibrahim 46-49",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_046_049.mp3"
+        },
+        {
+            "id": 175,
+            "name": "إبراهيم - آية 50-52",
+            "nameEn": "Ibrahim 50-52",
+            "audioUrl": "https://archive.org/download/Khawater_ElSha3rawy_MP3/014_050_052.mp3"
+        }
+    ]
+}

@@ -1,0 +1,686 @@
+[
+  {
+    "id": 1,
+    "name": "الفاتحة",
+    "nameEn": "Al-Fatiha",
+    "verses": 7
+  },
+  {
+    "id": 2,
+    "name": "البقرة",
+    "nameEn": "Al-Baqarah",
+    "verses": 286
+  },
+  {
+    "id": 3,
+    "name": "آل عمران",
+    "nameEn": "Aal-Imran",
+    "verses": 200
+  },
+  {
+    "id": 4,
+    "name": "النساء",
+    "nameEn": "An-Nisa",
+    "verses": 176
+  },
+  {
+    "id": 5,
+    "name": "المائدة",
+    "nameEn": "Al-Ma'idah",
+    "verses": 120
+  },
+  {
+    "id": 6,
+    "name": "الأنعام",
+    "nameEn": "Al-An'am",
+    "verses": 165
+  },
+  {
+    "id": 7,
+    "name": "الأعراف",
+    "nameEn": "Al-A'raf",
+    "verses": 206
+  },
+  {
+    "id": 8,
+    "name": "الأنفال",
+    "nameEn": "Al-Anfal",
+    "verses": 75
+  },
+  {
+    "id": 9,
+    "name": "التوبة",
+    "nameEn": "At-Tawbah",
+    "verses": 129
+  },
+  {
+    "id": 10,
+    "name": "يونس",
+    "nameEn": "Yunus",
+    "verses": 109
+  },
+  {
+    "id": 11,
+    "name": "هود",
+    "nameEn": "Hud",
+    "verses": 123
+  },
+  {
+    "id": 12,
+    "name": "يوسف",
+    "nameEn": "Yusuf",
+    "verses": 111
+  },
+  {
+    "id": 13,
+    "name": "الرعد",
+    "nameEn": "Ar-Ra'd",
+    "verses": 43
+  },
+  {
+    "id": 14,
+    "name": "إبراهيم",
+    "nameEn": "Ibrahim",
+    "verses": 52
+  },
+  {
+    "id": 15,
+    "name": "الحجر",
+    "nameEn": "Al-Hijr",
+    "verses": 99
+  },
+  {
+    "id": 16,
+    "name": "النحل",
+    "nameEn": "An-Nahl",
+    "verses": 128
+  },
+  {
+    "id": 17,
+    "name": "الإسراء",
+    "nameEn": "Al-Isra",
+    "verses": 111
+  },
+  {
+    "id": 18,
+    "name": "الكهف",
+    "nameEn": "Al-Kahf",
+    "verses": 110
+  },
+  {
+    "id": 19,
+    "name": "مريم",
+    "nameEn": "Maryam",
+    "verses": 98
+  },
+  {
+    "id": 20,
+    "name": "طه",
+    "nameEn": "Taha",
+    "verses": 135
+  },
+  {
+    "id": 21,
+    "name": "الأنبياء",
+    "nameEn": "Al-Anbiya",
+    "verses": 112
+  },
+  {
+    "id": 22,
+    "name": "الحج",
+    "nameEn": "Al-Hajj",
+    "verses": 78
+  },
+  {
+    "id": 23,
+    "name": "المؤمنون",
+    "nameEn": "Al-Mu'minun",
+    "verses": 118
+  },
+  {
+    "id": 24,
+    "name": "النور",
+    "nameEn": "An-Nur",
+    "verses": 64
+  },
+  {
+    "id": 25,
+    "name": "الفرقان",
+    "nameEn": "Al-Furqan",
+    "verses": 77
+  },
+  {
+    "id": 26,
+    "name": "الشعراء",
+    "nameEn": "Ash-Shu'ara",
+    "verses": 227
+  },
+  {
+    "id": 27,
+    "name": "النمل",
+    "nameEn": "An-Naml",
+    "verses": 93
+  },
+  {
+    "id": 28,
+    "name": "القصص",
+    "nameEn": "Al-Qasas",
+    "verses": 88
+  },
+  {
+    "id": 29,
+    "name": "العنكبوت",
+    "nameEn": "Al-Ankabut",
+    "verses": 69
+  },
+  {
+    "id": 30,
+    "name": "الروم",
+    "nameEn": "Ar-Rum",
+    "verses": 60
+  },
+  {
+    "id": 31,
+    "name": "لقمان",
+    "nameEn": "Luqman",
+    "verses": 34
+  },
+  {
+    "id": 32,
+    "name": "السجدة",
+    "nameEn": "As-Sajdah",
+    "verses": 30
+  },
+  {
+    "id": 33,
+    "name": "الأحزاب",
+    "nameEn": "Al-Ahzab",
+    "verses": 73
+  },
+  {
+    "id": 34,
+    "name": "سبأ",
+    "nameEn": "Saba",
+    "verses": 54
+  },
+  {
+    "id": 35,
+    "name": "فاطر",
+    "nameEn": "Fatir",
+    "verses": 45
+  },
+  {
+    "id": 36,
+    "name": "يس",
+    "nameEn": "Ya-Sin",
+    "verses": 83
+  },
+  {
+    "id": 37,
+    "name": "الصافات",
+    "nameEn": "As-Saffat",
+    "verses": 182
+  },
+  {
+    "id": 38,
+    "name": "ص",
+    "nameEn": "Sad",
+    "verses": 88
+  },
+  {
+    "id": 39,
+    "name": "الزمر",
+    "nameEn": "Az-Zumar",
+    "verses": 75
+  },
+  {
+    "id": 40,
+    "name": "غافر",
+    "nameEn": "Ghafir",
+    "verses": 85
+  },
+  {
+    "id": 41,
+    "name": "فصلت",
+    "nameEn": "Fussilat",
+    "verses": 54
+  },
+  {
+    "id": 42,
+    "name": "الشورى",
+    "nameEn": "Ash-Shuraa",
+    "verses": 53
+  },
+  {
+    "id": 43,
+    "name": "الزخرف",
+    "nameEn": "Az-Zukhruf",
+    "verses": 89
+  },
+  {
+    "id": 44,
+    "name": "الدخان",
+    "nameEn": "Ad-Dukhan",
+    "verses": 59
+  },
+  {
+    "id": 45,
+    "name": "الجاثية",
+    "nameEn": "Al-Jathiyah",
+    "verses": 37
+  },
+  {
+    "id": 46,
+    "name": "الأحقاف",
+    "nameEn": "Al-Ahqaf",
+    "verses": 35
+  },
+  {
+    "id": 47,
+    "name": "محمد",
+    "nameEn": "Muhammad",
+    "verses": 38
+  },
+  {
+    "id": 48,
+    "name": "الفتح",
+    "nameEn": "Al-Fath",
+    "verses": 29
+  },
+  {
+    "id": 49,
+    "name": "الحجرات",
+    "nameEn": "Al-Hujurat",
+    "verses": 18
+  },
+  {
+    "id": 50,
+    "name": "ق",
+    "nameEn": "Qaf",
+    "verses": 45
+  },
+  {
+    "id": 51,
+    "name": "الذاريات",
+    "nameEn": "Adh-Dhariyat",
+    "verses": 60
+  },
+  {
+    "id": 52,
+    "name": "الطور",
+    "nameEn": "At-Tur",
+    "verses": 49
+  },
+  {
+    "id": 53,
+    "name": "النجم",
+    "nameEn": "An-Najm",
+    "verses": 62
+  },
+  {
+    "id": 54,
+    "name": "القمر",
+    "nameEn": "Al-Qamar",
+    "verses": 55
+  },
+  {
+    "id": 55,
+    "name": "الرحمن",
+    "nameEn": "Ar-Rahman",
+    "verses": 78
+  },
+  {
+    "id": 56,
+    "name": "الواقعة",
+    "nameEn": "Al-Waqi'ah",
+    "verses": 96
+  },
+  {
+    "id": 57,
+    "name": "الحديد",
+    "nameEn": "Al-Hadid",
+    "verses": 29
+  },
+  {
+    "id": 58,
+    "name": "المجادلة",
+    "nameEn": "Al-Mujadila",
+    "verses": 22
+  },
+  {
+    "id": 59,
+    "name": "الحشر",
+    "nameEn": "Al-Hashr",
+    "verses": 24
+  },
+  {
+    "id": 60,
+    "name": "الممتحنة",
+    "nameEn": "Al-Mumtahanah",
+    "verses": 13
+  },
+  {
+    "id": 61,
+    "name": "الصف",
+    "nameEn": "As-Saff",
+    "verses": 14
+  },
+  {
+    "id": 62,
+    "name": "الجمعة",
+    "nameEn": "Al-Jumu'ah",
+    "verses": 11
+  },
+  {
+    "id": 63,
+    "name": "المنافقون",
+    "nameEn": "Al-Munafiqun",
+    "verses": 11
+  },
+  {
+    "id": 64,
+    "name": "التغابن",
+    "nameEn": "At-Taghabun",
+    "verses": 18
+  },
+  {
+    "id": 65,
+    "name": "الطلاق",
+    "nameEn": "At-Talaq",
+    "verses": 12
+  },
+  {
+    "id": 66,
+    "name": "التحريم",
+    "nameEn": "At-Tahrim",
+    "verses": 12
+  },
+  {
+    "id": 67,
+    "name": "الملك",
+    "nameEn": "Al-Mulk",
+    "verses": 30
+  },
+  {
+    "id": 68,
+    "name": "القلم",
+    "nameEn": "Al-Qalam",
+    "verses": 52
+  },
+  {
+    "id": 69,
+    "name": "الحاقة",
+    "nameEn": "Al-Haaqqa",
+    "verses": 52
+  },
+  {
+    "id": 70,
+    "name": "المعارج",
+    "nameEn": "Al-Ma'arij",
+    "verses": 44
+  },
+  {
+    "id": 71,
+    "name": "نوح",
+    "nameEn": "Nuh",
+    "verses": 28
+  },
+  {
+    "id": 72,
+    "name": "الجن",
+    "nameEn": "Al-Jinn",
+    "verses": 28
+  },
+  {
+    "id": 73,
+    "name": "المزمل",
+    "nameEn": "Al-Muzzammil",
+    "verses": 20
+  },
+  {
+    "id": 74,
+    "name": "المدثر",
+    "nameEn": "Al-Muddaththir",
+    "verses": 56
+  },
+  {
+    "id": 75,
+    "name": "القيامة",
+    "nameEn": "Al-Qiyamah",
+    "verses": 40
+  },
+  {
+    "id": 76,
+    "name": "الإنسان",
+    "nameEn": "Al-Insan",
+    "verses": 31
+  },
+  {
+    "id": 77,
+    "name": "المرسلات",
+    "nameEn": "Al-Mursalat",
+    "verses": 50
+  },
+  {
+    "id": 78,
+    "name": "النبأ",
+    "nameEn": "An-Naba",
+    "verses": 40
+  },
+  {
+    "id": 79,
+    "name": "النازعات",
+    "nameEn": "An-Nazi'at",
+    "verses": 46
+  },
+  {
+    "id": 80,
+    "name": "عبس",
+    "nameEn": "Abasa",
+    "verses": 42
+  },
+  {
+    "id": 81,
+    "name": "التكوير",
+    "nameEn": "At-Takwir",
+    "verses": 29
+  },
+  {
+    "id": 82,
+    "name": "الانفطار",
+    "nameEn": "Al-Infitar",
+    "verses": 19
+  },
+  {
+    "id": 83,
+    "name": "المطففين",
+    "nameEn": "Al-Mutaffifin",
+    "verses": 36
+  },
+  {
+    "id": 84,
+    "name": "الانشقاق",
+    "nameEn": "Al-Inshiqaq",
+    "verses": 25
+  },
+  {
+    "id": 85,
+    "name": "البروج",
+    "nameEn": "Al-Buruj",
+    "verses": 22
+  },
+  {
+    "id": 86,
+    "name": "الطارق",
+    "nameEn": "At-Tariq",
+    "verses": 17
+  },
+  {
+    "id": 87,
+    "name": "الأعلى",
+    "nameEn": "Al-A'la",
+    "verses": 19
+  },
+  {
+    "id": 88,
+    "name": "الغاشية",
+    "nameEn": "Al-Ghashiyah",
+    "verses": 26
+  },
+  {
+    "id": 89,
+    "name": "الفجر",
+    "nameEn": "Al-Fajr",
+    "verses": 30
+  },
+  {
+    "id": 90,
+    "name": "البلد",
+    "nameEn": "Al-Balad",
+    "verses": 20
+  },
+  {
+    "id": 91,
+    "name": "الشمس",
+    "nameEn": "Ash-Shams",
+    "verses": 15
+  },
+  {
+    "id": 92,
+    "name": "الليل",
+    "nameEn": "Al-Layl",
+    "verses": 21
+  },
+  {
+    "id": 93,
+    "name": "الضحى",
+    "nameEn": "Ad-Duhaa",
+    "verses": 11
+  },
+  {
+    "id": 94,
+    "name": "الشرح",
+    "nameEn": "Ash-Sharh",
+    "verses": 8
+  },
+  {
+    "id": 95,
+    "name": "التين",
+    "nameEn": "At-Tin",
+    "verses": 8
+  },
+  {
+    "id": 96,
+    "name": "العلق",
+    "nameEn": "Al-Alaq",
+    "verses": 19
+  },
+  {
+    "id": 97,
+    "name": "القدر",
+    "nameEn": "Al-Qadr",
+    "verses": 5
+  },
+  {
+    "id": 98,
+    "name": "البينة",
+    "nameEn": "Al-Bayyinah",
+    "verses": 8
+  },
+  {
+    "id": 99,
+    "name": "الزلزلة",
+    "nameEn": "Az-Zalzalah",
+    "verses": 8
+  },
+  {
+    "id": 100,
+    "name": "العاديات",
+    "nameEn": "Al-Adiyat",
+    "verses": 11
+  },
+  {
+    "id": 101,
+    "name": "القارعة",
+    "nameEn": "Al-Qari'ah",
+    "verses": 11
+  },
+  {
+    "id": 102,
+    "name": "التكاثر",
+    "nameEn": "At-Takathur",
+    "verses": 8
+  },
+  {
+    "id": 103,
+    "name": "العصر",
+    "nameEn": "Al-Asr",
+    "verses": 3
+  },
+  {
+    "id": 104,
+    "name": "الهمزة",
+    "nameEn": "Al-Humazah",
+    "verses": 9
+  },
+  {
+    "id": 105,
+    "name": "الفيل",
+    "nameEn": "Al-Fil",
+    "verses": 5
+  },
+  {
+    "id": 106,
+    "name": "قريش",
+    "nameEn": "Quraysh",
+    "verses": 4
+  },
+  {
+    "id": 107,
+    "name": "الماعون",
+    "nameEn": "Al-Ma'un",
+    "verses": 7
+  },
+  {
+    "id": 108,
+    "name": "الكوثر",
+    "nameEn": "Al-Kawthar",
+    "verses": 3
+  },
+  {
+    "id": 109,
+    "name": "الكافرون",
+    "nameEn": "Al-Kafirun",
+    "verses": 6
+  },
+  {
+    "id": 110,
+    "name": "النصر",
+    "nameEn": "An-Nasr",
+    "verses": 3
+  },
+  {
+    "id": 111,
+    "name": "المسد",
+    "nameEn": "Al-Masad",
+    "verses": 5
+  },
+  {
+    "id": 112,
+    "name": "الإخلاص",
+    "nameEn": "Al-Ikhlas",
+    "verses": 4
+  },
+  {
+    "id": 113,
+    "name": "الفلق",
+    "nameEn": "Al-Falaq",
+    "verses": 5
+  },
+  {
+    "id": 114,
+    "name": "الناس",
+    "nameEn": "An-Nas",
+    "verses": 6
+  }
+]

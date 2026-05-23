@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "إذاعة القرآن الكريم - القاهرة",
+    "nameEn": "Cairo Quran Radio",
+    "country": "مصر",
+    "url": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+    "image": "/assets/images/cairo_radio_logo.jpg"
+  },
+  {
+    "id": 2,
+    "name": "بث مباشر من الحرم المكي",
+    "nameEn": "Makkah Live",
+    "country": "السعودية",
+    "url": "https://stream.radiojar.com/4wqre23fytzuv",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 4,
+    "name": "الشيخ عبدالباسط عبدالصمد",
+    "nameEn": "Abdul Basit Abdul Samad",
+    "country": "مصر",
+    "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 5,
+    "name": "الشيخ محمود خليل الحصري",
+    "nameEn": "Mahmoud Khalil Al-Husary",
+    "country": "مصر",
+    "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 6,
+    "name": "الشيخ محمد صديق المنشاوي",
+    "nameEn": "Mohammad Siddiq Al-Minshawi",
+    "country": "مصر",
+    "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 7,
+    "name": "الشيخ مشاري العفاسي",
+    "nameEn": "Mishary Alafasy",
+    "country": "الكويت",
+    "url": "https://backup.qurango.net/radio/mishary_alafasi",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 8,
+    "name": "الشيخ ماهر المعيقلي",
+    "nameEn": "Maher Al-Muaiqly",
+    "country": "السعودية",
+    "url": "https://backup.qurango.net/radio/maher",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 9,
+    "name": "الشيخ عبدالرحمن السديس",
+    "nameEn": "Abdul Rahman Al-Sudais",
+    "country": "السعودية",
+    "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 10,
+    "name": "الشيخ سعود الشريم",
+    "nameEn": "Saud Al-Shuraim",
+    "country": "السعودية",
+    "url": "https://backup.qurango.net/radio/saud_alshuraim",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 11,
+    "name": "الشيخ ناصر القطامي",
+    "nameEn": "Nasser Al-Qatami",
+    "country": "السعودية",
+    "url": "https://backup.qurango.net/radio/nasser_alqatami",
+    "image": "/assets/images/radio_wave.jpg"
+  },
+  {
+    "id": 12,
+    "name": "الشيخ ياسر الدوسري",
+    "nameEn": "Yasser Al-Dosari",
+    "country": "السعودية",
+    "url": "https://backup.qurango.net/radio/yasser_aldosari",
+    "image": "/assets/images/radio_wave.jpg"
+  }
+]

@@ -104,6 +104,10 @@
         <meta-data
             android:name="flutter_deeplinking_enabled"
             android:value="true"/>
+
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2"/>
     </application>
 
     <queries>

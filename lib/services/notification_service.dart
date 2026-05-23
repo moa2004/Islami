@@ -1,252 +1,251 @@
-import 'dart:ui';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
-import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:timezone/timezone.dart' as tz;
-import 'package:timezone/data/latest.dart' as tzdata;
+import 'package:timezone/data/latest.dart' as tz_data;
+import 'package:flutter_timezone/flutter_timezone.dart';
 
 class NotificationService {
-  static final FlutterLocalNotificationsPlugin _notifications =
+  static final FlutterLocalNotificationsPlugin _plugin =
       FlutterLocalNotificationsPlugin();
-  static final FirebaseMessaging _messaging = FirebaseMessaging.instance;
 
   static Future<void> initialize() async {
-    tzdata.initializeTimeZones();
-
+    tz_data.initializeTimeZones();
+    try {
+      final String currentTimeZone = (await FlutterTimezone.getLocalTimezone()).identifier;
+      tz.setLocalLocation(tz.getLocation(currentTimeZone));
+    } catch (_) {}
+    
     const androidSettings =
         AndroidInitializationSettings('@mipmap/ic_launcher');
     const iosSettings = DarwinInitializationSettings(
-      requestAlertPermission: true,
-      requestBadgePermission: true,
-      requestSoundPermission: true,
+      requestAlertPermission: false,
+      requestBadgePermission: false,
+      requestSoundPermission: false,
     );
-
-    const settings = InitializationSettings(
-      android: androidSettings,
-      iOS: iosSettings,
-    );
-
-    await _notifications.initialize(
+    const settings =
+        InitializationSettings(android: androidSettings, iOS: iosSettings);
+    await _plugin.initialize(
       settings,
       onDidReceiveNotificationResponse: _onNotificationTapped,
     );
-
-    await _messaging.requestPermission(
-      alert: true,
-      badge: true,
-      sound: true,
-      announcement: true,
-      criticalAlert: true,
-    );
-
-    FirebaseMessaging.onBackgroundMessage(_handleBackgroundMessage);
-    FirebaseMessaging.onMessage.listen(_handleForegroundMessage);
   }
 
-  static Future<void> _handleBackgroundMessage(RemoteMessage message) async {
-    await showNotification(
-      title: message.notification?.title ?? 'Muslim Guide',
-      body: message.notification?.body ?? '',
+  static Future<void> showTestNotification() async {
+    const androidDetails = AndroidNotificationDetails(
+      'test_channel',
+      'Test Notifications',
+      importance: Importance.max,
+      priority: Priority.high,
+      icon: '@mipmap/ic_launcher',
+      largeIcon: DrawableResourceAndroidBitmap('app_logo'),
+    );
+    const iosDetails = DarwinNotificationDetails(
+        presentAlert: true, presentBadge: true, presentSound: true);
+    const details = NotificationDetails(android: androidDetails, iOS: iosDetails);
+    await _plugin.show(
+      9999,
+      'تجربة الإشعارات',
+      'إذا ظهر هذا الإشعار، فالإشعارات تعمل بنجاح!',
+      details,
     );
   }
 
-  static void _handleForegroundMessage(RemoteMessage message) {
-    showNotification(
-      title: message.notification?.title ?? 'Muslim Guide',
-      body: message.notification?.body ?? '',
-    );
+  static Future<void> requestPermissions() async {
+    try {
+      final androidPlugin = _plugin.resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin>();
+      if (androidPlugin != null) {
+        await androidPlugin.requestNotificationsPermission();
+        await androidPlugin.requestExactAlarmsPermission();
+      }
+
+      final iosPlugin = _plugin.resolvePlatformSpecificImplementation<
+          IOSFlutterLocalNotificationsPlugin>();
+      if (iosPlugin != null) {
+        await iosPlugin.requestPermissions(
+          alert: true,
+          badge: true,
+          sound: true,
+        );
+      }
+    } catch (_) {}
   }
 
   static void _onNotificationTapped(NotificationResponse response) {}
 
-  static Future<void> showNotification({
-    required String title,
-    required String body,
-    String? payload,
-  }) async {
-    const androidDetails = AndroidNotificationDetails(
-      'muslim_guide_channel',
-      'Muslim Guide',
-      channelDescription: 'تنبيهات مواقيت الصلاة والأذكار',
-      importance: Importance.high,
-      priority: Priority.high,
-      icon: '@mipmap/ic_launcher',
-      color: Color(0xFF10B981),
-      enableVibration: true,
-      playSound: true,
-    );
-
-    const iosDetails = DarwinNotificationDetails(
-      presentAlert: true,
-      presentBadge: true,
-      presentSound: true,
-    );
-
-    const details = NotificationDetails(
-      android: androidDetails,
-      iOS: iosDetails,
-    );
-
-    await _notifications.show(
-      DateTime.now().millisecondsSinceEpoch ~/ 1000,
-      title,
-      body,
-      details,
-      payload: payload,
-    );
-  }
-
-  static Future<void> scheduleAdhanNotification({
-    required int id,
-    required String prayerName,
-    required DateTime prayerTime,
-    String? adhanSound,
-  }) async {
+  static Future<void> _schedule(
+      {required int id,
+      required String title,
+      required String body,
+      required DateTime time,
+      required String channelId,
+      required String channelName,
+      Importance importance = Importance.max}) async {
+    if (time.isBefore(DateTime.now())) return;
+    final scheduledDate = tz.TZDateTime.from(time, tz.local);
     final androidDetails = AndroidNotificationDetails(
-      'adhan_channel',
-      'الأذان',
-      channelDescription: 'تنبيهات الأذان ومواقيت الصلاة',
-      importance: Importance.max,
-      priority: Priority.max,
-      icon: '@mipmap/ic_launcher',
-      color: const Color(0xFF10B981),
+      channelId,
+      channelName,
+      importance: importance,
+      priority: Priority.high,
+      showWhen: true,
       enableVibration: true,
       playSound: true,
-      sound: adhanSound != null
-          ? RawResourceAndroidNotificationSound(adhanSound)
-          : null,
-      fullScreenIntent: true,
-      category: AndroidNotificationCategory.alarm,
+      icon: '@mipmap/ic_launcher',
+      largeIcon: const DrawableResourceAndroidBitmap('app_logo'),
+      styleInformation: BigTextStyleInformation(body, contentTitle: title),
     );
-
     const iosDetails = DarwinNotificationDetails(
-      presentAlert: true,
-      presentBadge: true,
-      presentSound: true,
-      interruptionLevel: InterruptionLevel.timeSensitive,
-    );
-
-    final details = NotificationDetails(
-      android: androidDetails,
-      iOS: iosDetails,
-    );
-
-    await _notifications.zonedSchedule(
-      id,
-      'حان وقت $prayerName',
-      'حيَّ على الصلاة 🕌',
-      tz.TZDateTime.from(prayerTime, tz.local),
-      details,
-      androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
-      uiLocalNotificationDateInterpretation:
-          UILocalNotificationDateInterpretation.absoluteTime,
-      matchDateTimeComponents: DateTimeComponents.time,
-    );
+        presentAlert: true, presentBadge: true, presentSound: true);
+    final details =
+        NotificationDetails(android: androidDetails, iOS: iosDetails);
+    await _plugin.zonedSchedule(id, title, body, scheduledDate, details,
+        androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
+        uiLocalNotificationDateInterpretation:
+            UILocalNotificationDateInterpretation.absoluteTime);
   }
 
-  static Future<void> scheduleDailyAdhkar({
-    required int id,
-    required String title,
-    required String body,
-    required int hour,
-    required int minute,
-  }) async {
-    const androidDetails = AndroidNotificationDetails(
-      'adhkar_channel',
-      'الأذكار',
-      channelDescription: 'تذكير بأذكار الصباح والمساء',
-      importance: Importance.high,
-      priority: Priority.high,
-      icon: '@mipmap/ic_launcher',
-      color: Color(0xFF10B981),
-    );
+  static Future<void> scheduleAdhanNotification(
+      {required int id,
+      required String prayerName,
+      required DateTime prayerTime}) async {
+    await _schedule(
+        id: id,
+        title: '🕌 حان وقت $prayerName',
+        body: 'حيَّ على الصلاة - حيَّ على الفلاح',
+        time: prayerTime,
+        channelId: 'prayer_times',
+        channelName: 'مواقيت الصلاة');
+  }
 
-    const iosDetails = DarwinNotificationDetails(
-      presentAlert: true,
-      presentBadge: true,
-      presentSound: true,
-    );
+  static Future<void> schedulePreAdhanReminder(
+      {required int id,
+      required String prayerName,
+      required DateTime prayerTime}) async {
+    final reminderTime = prayerTime.subtract(const Duration(minutes: 15));
+    await _schedule(
+        id: id,
+        title: '⏰ $prayerName بعد 15 دقيقة',
+        body: 'استعد لصلاة $prayerName - توضأ وتهيأ',
+        time: reminderTime,
+        channelId: 'pre_prayer',
+        channelName: 'تذكير قبل الصلاة');
+  }
 
-    const details = NotificationDetails(
-      android: androidDetails,
-      iOS: iosDetails,
-    );
+  static Future<void> schedulePostPrayerReminder(
+      {required int id,
+      required String prayerName,
+      required DateTime prayerTime}) async {
+    final reminderTime = prayerTime.add(const Duration(minutes: 20));
+    await _schedule(
+        id: id,
+        title: '❓ هل صليت $prayerName؟',
+        body: 'لا تؤخر صلاتك - "إن الصلاة كانت على المؤمنين كتاباً موقوتاً"',
+        time: reminderTime,
+        channelId: 'post_prayer',
+        channelName: 'تذكير بعد الأذان');
+  }
 
+  static Future<void> scheduleDuhaNotification(
+      {required DateTime duhaTime}) async {
+    await _schedule(
+        id: 200,
+        title: '☀️ صلاة الضحى',
+        body: 'لا تنسَ صلاة الضحى - أقلها ركعتان وأجرها عظيم',
+        time: duhaTime,
+        channelId: 'reminders',
+        channelName: 'التذكيرات');
+  }
+
+  static Future<void> scheduleMorningAdhkar({required DateTime time}) async {
+    await _schedule(
+        id: 300,
+        title: '🌅 أذكار الصباح',
+        body: 'حصّن يومك بأذكار الصباح - "فاذكروني أذكركم"',
+        time: time,
+        channelId: 'adhkar',
+        channelName: 'الأذكار');
+  }
+
+  static Future<void> scheduleEveningAdhkar({required DateTime time}) async {
+    await _schedule(
+        id: 301,
+        title: '🌙 أذكار المساء',
+        body: 'اختم يومك بأذكار المساء - حفظك الله من كل سوء',
+        time: time,
+        channelId: 'adhkar',
+        channelName: 'الأذكار');
+  }
+
+  static Future<void> scheduleFridayKahf() async {
     final now = DateTime.now();
-    var scheduledDate = DateTime(now.year, now.month, now.day, hour, minute);
-    if (scheduledDate.isBefore(now)) {
-      scheduledDate = scheduledDate.add(const Duration(days: 1));
+    var nextFriday = now;
+    while (nextFriday.weekday != DateTime.friday) {
+      nextFriday = nextFriday.add(const Duration(days: 1));
     }
-
-    await _notifications.zonedSchedule(
-      id,
-      title,
-      body,
-      tz.TZDateTime.from(scheduledDate, tz.local),
-      details,
-      androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
-      uiLocalNotificationDateInterpretation:
-          UILocalNotificationDateInterpretation.absoluteTime,
-      matchDateTimeComponents: DateTimeComponents.time,
-    );
+    final kahfTime =
+        DateTime(nextFriday.year, nextFriday.month, nextFriday.day, 9, 0);
+    if (kahfTime.isBefore(now)) return;
+    await _schedule(
+        id: 400,
+        title: '📖 سورة الكهف',
+        body:
+            'اليوم الجمعة - لا تنسَ قراءة سورة الكهف، فإن لها نوراً بين الجمعتين',
+        time: kahfTime,
+        channelId: 'weekly',
+        channelName: 'تذكيرات أسبوعية');
   }
 
-  static Future<void> cancelNotification(int id) async {
-    await _notifications.cancel(id);
+  static Future<void> scheduleLastThirdOfNight(
+      {required DateTime fajrTime}) async {
+    final now = DateTime.now();
+    final maghribYesterday = DateTime(now.year, now.month, now.day - 1, 18, 30);
+    final nightDuration = fajrTime.difference(maghribYesterday);
+    final lastThird =
+        fajrTime.subtract(Duration(minutes: nightDuration.inMinutes ~/ 3));
+    if (lastThird.isBefore(now)) return;
+    await _schedule(
+        id: 500,
+        title: '🤲 الثلث الأخير من الليل',
+        body:
+            'ينزل ربنا إلى السماء الدنيا فيقول: هل من سائل فأعطيه؟ هل من داعٍ فأستجيب له؟',
+        time: lastThird,
+        channelId: 'night_prayer',
+        channelName: 'قيام الليل');
   }
 
-  static Future<void> cancelAllNotifications() async {
-    await _notifications.cancelAll();
+  static Future<void> scheduleHourlyDhikr() async {
+    final now = DateTime.now();
+    final dhikrs = [
+      'سبحان الله وبحمده سبحان الله العظيم',
+      'لا إله إلا الله وحده لا شريك له',
+      'لا حول ولا قوة إلا بالله',
+      'أستغفر الله العظيم وأتوب إليه',
+      'اللهم صل وسلم على نبينا محمد',
+      'سبحان الله والحمد لله ولا إله إلا الله والله أكبر',
+      'حسبي الله لا إله إلا هو عليه توكلت',
+      'رب اغفر لي وارحمني واهدني وعافني وارزقني',
+      'اللهم إنك عفو تحب العفو فاعف عني',
+      'اللهم أعني على ذكرك وشكرك وحسن عبادتك',
+      'يا حي يا قيوم برحمتك أستغيث',
+    ];
+    for (int hour = 7; hour <= 23; hour++) {
+      final time = DateTime(now.year, now.month, now.day, hour, 0);
+      if (time.isAfter(now)) {
+        final dhikr = dhikrs[(hour) % dhikrs.length];
+        await _schedule(
+            id: 600 + hour,
+            title: '💚 ذكر الله',
+            body: dhikr,
+            time: time,
+            channelId: 'hourly_dhikr',
+            channelName: 'ذكر كل ساعة',
+            importance: Importance.max);
+      }
+    }
   }
 
-  /// Schedule daily Duha prayer notification
-  /// Duha prayer time is between sunrise + 15min and before Dhuhr
-  /// We'll schedule it at a fixed time provided by caller (calculated from prayer times)
-  static Future<void> scheduleDuhaNotification({
-    required DateTime duhaTime,
-  }) async {
-    const androidDetails = AndroidNotificationDetails(
-      'duha_channel',
-      'صلاة الضحى',
-      channelDescription: 'تذكير بصلاة الضحى وفضلها',
-      importance: Importance.high,
-      priority: Priority.high,
-      icon: '@mipmap/ic_launcher',
-      color: Color(0xFFF59E0B), // Amber color for Duha (sun)
-      enableVibration: true,
-      playSound: true,
-      styleInformation: BigTextStyleInformation(
-        'صلاة الضحى سنة مؤكدة عن النبي ﷺ\n\n'
-        '✨ من صلى الضحى ركعتين لم يُكتب من الغافلين\n'
-        '✨ من صلى أربعاً كُتب من العابدين\n'
-        '✨ من صلى ستاً كُفي ذلك اليوم\n'
-        '✨ من صلى ثمانياً كُتب من القانتين\n'
-        '✨ من صلى اثنتي عشرة بنى الله له بيتاً في الجنة',
-        contentTitle: '🌅 حان وقت صلاة الضحى',
-        summaryText: 'سنة مؤكدة',
-      ),
-    );
-
-    const iosDetails = DarwinNotificationDetails(
-      presentAlert: true,
-      presentBadge: true,
-      presentSound: true,
-    );
-
-    const details = NotificationDetails(
-      android: androidDetails,
-      iOS: iosDetails,
-    );
-
-    await _notifications.zonedSchedule(
-      999, // Unique ID for Duha notification
-      '🌅 حان وقت صلاة الضحى',
-      'صلاة الضحى سنة مؤكدة - من صلى اثنتي عشرة ركعة بنى الله له بيتاً في الجنة',
-      tz.TZDateTime.from(duhaTime, tz.local),
-      details,
-      androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
-      uiLocalNotificationDateInterpretation:
-          UILocalNotificationDateInterpretation.absoluteTime,
-      matchDateTimeComponents: DateTimeComponents.time,
-    );
-  }
+  static Future<void> cancelAllNotifications() async =>
+      await _plugin.cancelAll();
+  static Future<void> cancelNotification(int id) async =>
+      await _plugin.cancel(id);
 }

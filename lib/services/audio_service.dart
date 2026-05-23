@@ -1,119 +1,107 @@
+import 'dart:async';
 import 'package:just_audio/just_audio.dart';
-import 'package:audio_service/audio_service.dart';
 import 'package:flutter/foundation.dart';
 
-class AppAudioService {
-  static AudioHandler? _audioHandler;
+class AudioTrack {
+  final String title;
+  final String? artist;
+  final String url;
+  final String? imageUrl;
 
-  static Future<void> initialize() async {
-    if (_audioHandler != null) return;
-
-    _audioHandler = await AudioService.init(
-      builder: () => AppAudioHandler(),
-      config: const AudioServiceConfig(
-        androidNotificationChannelId: 'com.islamiguide.muslim_guide.audio',
-        androidNotificationChannelName: 'القرآن الكريم',
-        androidNotificationOngoing: true,
-        androidStopForegroundOnPause: true,
-      ),
-    );
-  }
-
-  static Future<void> play(String url) async {
-    await initialize();
-    try {
-      if (_audioHandler != null) {
-        await _audioHandler!.playFromUri(Uri.parse(url));
-      }
-    } catch (e) {
-      debugPrint('Error playing audio: $e');
-    }
-  }
-
-  static Future<void> pause() async {
-    await _audioHandler?.pause();
-  }
-
-  static Future<void> stop() async {
-    await _audioHandler?.stop();
-  }
-
-  static Future<void> seek(Duration position) async {
-    await _audioHandler?.seek(position);
-  }
-
-  static Stream<PlaybackState> get playbackStateStream =>
-      _audioHandler?.playbackState ?? Stream.empty();
-
-  static Stream<MediaItem?> get mediaItemStream =>
-      _audioHandler?.mediaItem ?? Stream.empty();
+  const AudioTrack({
+    required this.title,
+    this.artist,
+    required this.url,
+    this.imageUrl,
+  });
 }
 
-class AppAudioHandler extends BaseAudioHandler {
-  final _player = AudioPlayer();
+class AppAudioService {
+  static final AudioPlayer _player = AudioPlayer();
+  static List<AudioTrack> _playlist = [];
+  static int _currentIndex = -1;
+  static AudioTrack? _currentTrack;
+  static final _trackController = StreamController<AudioTrack?>.broadcast();
 
-  AppAudioHandler() {
-    _player.playbackEventStream.map(_transformEvent).pipe(playbackState);
+  static Future<void> initialize() async {
+    _player.processingStateStream.listen((state) {
+      if (state == ProcessingState.completed) {
+        _onTrackCompleted();
+      }
+    });
   }
 
-  PlaybackState _transformEvent(PlaybackEvent event) {
-    return PlaybackState(
-      controls: [
-        MediaControl.rewind,
-        if (_player.playing) MediaControl.pause else MediaControl.play,
-        MediaControl.stop,
-        MediaControl.fastForward,
-      ],
-      systemActions: const {
-        MediaAction.seek,
-        MediaAction.seekForward,
-        MediaAction.seekBackward,
-      },
-      androidCompactActionIndices: const [0, 1, 3],
-      processingState: const {
-        ProcessingState.idle: AudioProcessingState.idle,
-        ProcessingState.loading: AudioProcessingState.loading,
-        ProcessingState.buffering: AudioProcessingState.buffering,
-        ProcessingState.ready: AudioProcessingState.ready,
-        ProcessingState.completed: AudioProcessingState.completed,
-      }[_player.processingState]!,
-      playing: _player.playing,
-      updatePosition: _player.position,
-      bufferedPosition: _player.bufferedPosition,
-      speed: _player.speed,
-      queueIndex: event.currentIndex,
-    );
-  }
-
-  @override
-  Future<void> playFromUri(Uri uri, [Map<String, dynamic>? extras]) async {
-    try {
-      await _player.setUrl(uri.toString());
-
-      // Update metadata for notification
-      mediaItem.add(MediaItem(
-        id: uri.toString(),
-        album: 'Muslim Guide',
-        title: 'القرآن الكريم',
-        artUri: Uri.parse(
-            'https://muslim-guide-nine.vercel.app/icons/icon-512x512.png'),
-      ));
-
-      await _player.play();
-    } catch (e) {
-      debugPrint('Error in playFromUri: $e');
+  static Future<void> _onTrackCompleted() async {
+    if (_currentIndex < _playlist.length - 1) {
+      await skipToNext();
     }
   }
 
-  @override
-  Future<void> play() => _player.play();
+  static Future<void> playTrack(AudioTrack track, {List<AudioTrack>? playlist}) async {
+    if (playlist != null) {
+      _playlist = playlist;
+      _currentIndex = playlist.indexWhere((t) => t.url == track.url);
+      if (_currentIndex < 0) _currentIndex = 0;
+    } else {
+      _playlist = [track];
+      _currentIndex = 0;
+    }
+    _currentTrack = track;
+    _trackController.add(track);
 
-  @override
-  Future<void> pause() => _player.pause();
+    try {
+      debugPrint('[Audio] setUrl: ${track.url}');
+      final dur = await _player.setUrl(track.url);
+      debugPrint('[Audio] setUrl OK, duration=$dur');
+      debugPrint('[Audio] calling play()...');
+      await _player.play();
+      debugPrint('[Audio] play() called, playing=${_player.playing}, pos=${_player.position}');
+    } catch (e, st) {
+      debugPrint('[Audio] ERROR: $e');
+      debugPrint('[Audio] STACK: $st');
+    }
+  }
 
-  @override
-  Future<void> stop() => _player.stop();
+  static Future<void> play() async => await _player.play();
+  static Future<void> pause() async => await _player.pause();
 
-  @override
-  Future<void> seek(Duration position) => _player.seek(position);
+  static Future<void> stop() async {
+    await _player.stop();
+    _currentTrack = null;
+    _playlist = [];
+    _currentIndex = -1;
+    _trackController.add(null);
+  }
+
+  static Future<void> seek(Duration position) async => await _player.seek(position);
+
+  static Future<void> skipToNext() async {
+    if (_currentIndex < _playlist.length - 1) {
+      _currentIndex++;
+      await playTrack(_playlist[_currentIndex], playlist: _playlist);
+    }
+  }
+
+  static Future<void> skipToPrevious() async {
+    if (_player.position.inSeconds > 3) {
+      await _player.seek(Duration.zero);
+      return;
+    }
+    if (_currentIndex > 0) {
+      _currentIndex--;
+      await playTrack(_playlist[_currentIndex], playlist: _playlist);
+    }
+  }
+
+  static Stream<Duration> get positionStream => _player.positionStream;
+  static Stream<Duration?> get durationStream => _player.durationStream;
+  static Stream<Duration> get bufferedPositionStream => _player.bufferedPositionStream;
+  static Stream<PlayerState> get playerStateStream => _player.playerStateStream;
+  static Stream<AudioTrack?> get trackStream => _trackController.stream;
+
+  static bool get isPlaying => _player.playing;
+  static AudioTrack? get currentTrack => _currentTrack;
+  static List<AudioTrack> get playlist => _playlist;
+  static int get currentIndex => _currentIndex;
+  static ProcessingState get processingState => _player.processingState;
 }
