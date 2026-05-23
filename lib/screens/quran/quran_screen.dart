@@ -102,7 +102,12 @@ class _QuranScreenState extends State<QuranScreen> with SingleTickerProviderStat
         if (lastRead > 0) Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: GestureDetector(
-            onTap: () => Navigator.pushNamed(context, AppRoutes.surahReader, arguments: {'surahNumber': lastRead, 'surahName': lastSurahName}),
+            onTap: () async {
+              if (context.mounted) {
+                await Navigator.pushNamed(context, AppRoutes.surahReader, arguments: {'surahNumber': lastRead, 'surahName': lastSurahName});
+                if (context.mounted) setState(() {});
+              }
+            },
             child: Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
@@ -155,7 +160,12 @@ class _QuranScreenState extends State<QuranScreen> with SingleTickerProviderStat
               Text('آية ${StorageService.lastReadAyah}', style: const TextStyle(color: AppColors.textMuted)),
               const SizedBox(height: 24),
               ElevatedButton.icon(
-                onPressed: () => Navigator.pushNamed(context, AppRoutes.surahReader, arguments: {'surahNumber': lastRead, 'surahName': lastSurahName}),
+                onPressed: () async {
+                  if (context.mounted) {
+                    await Navigator.pushNamed(context, AppRoutes.surahReader, arguments: {'surahNumber': lastRead, 'surahName': lastSurahName});
+                    if (context.mounted) setState(() {});
+                  }
+                },
                 icon: const Icon(Icons.play_arrow_rounded), label: const Text('متابعة القراءة'),
               ),
             ])),
@@ -189,9 +199,12 @@ class _QuranScreenState extends State<QuranScreen> with SingleTickerProviderStat
           child: Icon(isFav ? Icons.favorite : Icons.favorite_border, color: AppColors.accent),
         ),
         child: ListTile(
-          onTap: () {
-            StorageService.setLastReadSurah(number);
-            Navigator.pushNamed(context, AppRoutes.surahReader, arguments: {'surahNumber': number, 'surahName': name});
+          onTap: () async {
+            await StorageService.setLastReadSurah(number);
+            if (context.mounted) {
+              await Navigator.pushNamed(context, AppRoutes.surahReader, arguments: {'surahNumber': number, 'surahName': name});
+              if (context.mounted) setState(() {});
+            }
           },
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
           tileColor: Theme.of(context).cardColor,
